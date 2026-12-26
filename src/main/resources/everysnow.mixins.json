@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.everysnow.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "everysnow.refmap.json",
+  "mixins": ["BiomeMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
